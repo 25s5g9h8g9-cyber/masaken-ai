@@ -1,0 +1,14 @@
+{
+  "name": "masaken-ai-line",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/webhook.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.5.0",
+    "googleapis": "^144.0.0",
+    "openai": "^4.73.0"
+  }
+}
